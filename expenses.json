@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "amount": 300.0,
+        "category": "Food",
+        "description": "Dinner with Family",
+        "date": "02-12-2026"
+    },
+    {
+        "id": 3,
+        "amount": 7000.0,
+        "category": "Movie",
+        "description": "On Ramayan",
+        "date": "17-11-2026"
+    },
+    {
+        "id": 3,
+        "amount": 600.0,
+        "category": "Rashan",
+        "description": "Rashan form Amit bhai shop",
+        "date": "10-12-2026"
+    }
+]
